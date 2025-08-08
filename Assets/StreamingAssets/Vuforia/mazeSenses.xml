@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="qcar_config.xsd">
+  <Tracking>
+    <ImageTarget name="Player" size="5.000000 5.000000" />
+    <ImageTarget name="Go" size="5.000000 4.984663" />
+    <ImageTarget name="End" size="5.000000 4.984663" />
+    <ImageTarget name="CC" size="4.000000 1.096936" />
+    <ImageTarget name="BB" size="5.000000 4.976236" />
+    <ImageTarget name="AA" size="5.000000 4.822064" />
+  </Tracking>
+</QCARConfig>
